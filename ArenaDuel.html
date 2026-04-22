@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARENA DUEL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet">
+   <link rel="stylesheet" href="ArenaDuel.css">
+</head>
+
+<body>
+
+  <div id="cur"><b></b></div>
+
+  <div id="hud">
+    <div class="ph l1">
+      <div class="pn">PLAYER · 1</div>
+      <div class="hrow" id="H1"></div>
+      <div class="pw" id="W1"><span class="wi">—</span><span id="WN1">UNARMED</span><span id="WA1" class="wa"></span>
+      </div>
+    </div>
+    <div class="ch">
+      <div class="logo">ARENA DUEL</div>
+      <div class="sd">
+        <span class="sv r" id="SR">0</span>
+        <span class="ss">·VS·</span>
+        <span class="sv b" id="SB">0</span>
+      </div>
+      <div class="sl">SESSION</div>
+    </div>
+    <div class="ph r2">
+      <div class="pn">PLAYER · 2</div>
+      <div class="hrow" id="H2"></div>
+      <div class="pw" id="W2"><span class="wi">—</span><span id="WN2">UNARMED</span><span id="WA2" class="wa"></span>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="cv"></canvas>
+  <div id="fl"></div>
+  <div id="rt"></div>
+  <div id="kf"></div>
+  <div id="cd" class="h">
+    <div class="cdn" id="CDN">3</div>
+  </div>
+
+  <div class="ov" id="ovS">
+    <div class="stitle">ARENA DUEL</div>
+    <div class="ssub">Combat Edition &nbsp;·&nbsp; 2-Player Local</div>
+    <div class="cg">
+      <div class="cp red">
+        <div class="cp-h">
+          <div class="cp-b">P1</div>
+          <div class="cp-n">PLAYER 1</div>
+        </div>
+        <div class="kl wasd">
+          <div class="kb kw">W</div>
+          <div class="kb ka">A</div>
+          <div class="kb ks">S</div>
+          <div class="kb kd">D</div>
+        </div>
+      </div>
+      <div class="cp blue">
+        <div class="cp-h">
+          <div class="cp-b">P2</div>
+          <div class="cp-n">PLAYER 2</div>
+        </div>
+        <div class="kl arr">
+          <div class="kb ku">▲</div>
+          <div class="kb kll">◀</div>
+          <div class="kb kdd">▼</div>
+          <div class="kb krr">▶</div>
+        </div>
+      </div>
+    </div>
+    <div class="wshow">
+      <div class="wtag"><span class="wt">🔫</span>Assault Rifle</div>
+      <div class="wtag"><span class="wt">💥</span>Shotgun</div>
+      <div class="wtag"><span class="wt">🔫</span>Revolver</div>
+      <div class="wtag"><span class="wt">🔫</span>SMG</div>
+      <div class="wtag"><span class="wt">⚙️</span>Minigun</div>
+      <div class="wtag"><span class="wt">🔪</span>Combat Knife</div>
+    </div>
+    <button class="btn btn-p" id="btnS">ENTER ARENA</button>
+    <br><br>
+    <button class="btn btn-g" id="btnR">RESET SCORES</button>
+  </div>
+
+  <div class="ov h" id="ovW">
+    <div class="wtag2">MATCH COMPLETE</div>
+    <div class="wname" id="WN">PLAYER 1</div>
+    <div class="wsub" id="WSB">RED WINS THE ROUND</div>
+    <div class="mst">
+      <div class="msc">
+        <div class="msc-l">Total Shots</div>
+        <div class="msc-v" id="MSH">0</div>
+      </div>
+      <div class="msc">
+        <div class="msc-l">Duration</div>
+        <div class="msc-v" id="MST">0:00</div>
+      </div>
+      <div class="msc">
+        <div class="msc-l">Weapons Used</div>
+        <div class="msc-v" id="MSW">0</div>
+      </div>
+    </div>
+    <div class="brow">
+      <button class="btn btn-p" id="btnRM">REMATCH</button>
+      <button class="btn btn-g" id="btnMN">MENU</button>
+    </div>
+  </div>
+     <script src="ArenaDuel.js"></script>
+
+</body>
+
+</html>
